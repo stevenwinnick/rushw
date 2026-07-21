@@ -1,0 +1,21 @@
+{
+  "type": "noun",
+  "production_cues": ["dog"],
+  "nominative_singular": "соба́ка",
+  "nominative_singular_card": "У меня́ есть соба́ка.",
+  "gender": "feminine",
+  "animacy": "animate",
+  "indeclinable": false,
+  "plural_only": false,
+  "genitive_singular": "соба́ки",
+  "dative_singular": "соба́ке",
+  "accusative_singular": "соба́ку",
+  "instrumental_singular": "соба́кой",
+  "prepositional_singular": "соба́ке",
+  "nominative_plural": "соба́ки",
+  "genitive_plural": "соба́к",
+  "note": "The most common word for a dog.",
+  "custom_fields": [
+    {"key": "diminutive", "value": "соба́чка"}
+  ]
+}

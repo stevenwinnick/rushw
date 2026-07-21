@@ -1,0 +1,14 @@
+{
+  "type": "adjective",
+  "production_cues": ["beautiful"],
+  "masculine": "краси́вый",
+  "feminine": "краси́вая",
+  "neuter": "краси́вое",
+  "plural": "краси́вые",
+  "comparative": "краси́вее",
+  "superlative": "краси́вейший",
+  "short_masculine": "краси́в",
+  "short_feminine": "краси́ва",
+  "short_neuter": "краси́во",
+  "short_plural": "краси́вы"
+}

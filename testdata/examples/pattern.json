@@ -1,0 +1,9 @@
+{
+  "type": "pattern",
+  "production_cues": [
+    "Say \"I have a dog\" using the у + genitive possession pattern",
+    "Say \"I have a car\" using the same pattern"
+  ],
+  "explanation": "Possession uses «у + genitive» with есть: У меня́ есть <nominative>. To negate, drop есть and put the thing in the genitive: У меня́ нет <genitive>.",
+  "note": "Practice with different nouns."
+}
