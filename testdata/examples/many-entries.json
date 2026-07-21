@@ -1,0 +1,15 @@
+[
+  {
+    "type": "other-word",
+    "production_cues": ["always"],
+    "word": "всегда́",
+    "part_of_speech": "adverb"
+  },
+  {
+    "type": "expression",
+    "production_cues": ["Thank you"],
+    "expression": "Спаси́бо",
+    "expression_type": "phrase",
+    "register": "neutral"
+  }
+]

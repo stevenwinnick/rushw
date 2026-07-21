@@ -1,1 +1,22 @@
+# Go
+/bin/
+rushw
+*.test
+*.out
 
+# Databases
+*.db
+*.db-journal
+*.sqlite
+
+# Export artifacts
+/dist/
+*.apkg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.DS_Store

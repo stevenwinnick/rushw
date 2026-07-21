@@ -1,0 +1,9 @@
+{
+  "type": "expression",
+  "production_cues": ["How are you?"],
+  "expression": "Как дела́?",
+  "expression_type": "response",
+  "literal_english": "How (are the) affairs?",
+  "register": "neutral",
+  "note": "Everyday greeting; reply with Хорошо́, спаси́бо."
+}

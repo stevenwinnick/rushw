@@ -1,0 +1,20 @@
+{
+  "type": "verb",
+  "production_cues": ["to read"],
+  "imperfective": "чита́ть",
+  "perfective": "прочита́ть",
+  "government": "что (accusative)",
+  "first_person_singular_present_future": "чита́ю",
+  "second_person_singular_present_future": "чита́ешь",
+  "third_person_singular_present_future": "чита́ет",
+  "first_person_plural_present_future": "чита́ем",
+  "second_person_plural_present_future": "чита́ете",
+  "third_person_plural_present_future": "чита́ют",
+  "past_masculine": "чита́л",
+  "past_feminine": "чита́ла",
+  "past_neuter": "чита́ло",
+  "past_plural": "чита́ли",
+  "imperative_singular": "чита́й",
+  "imperative_plural": "чита́йте",
+  "note": "Aspectual pair: imperfective чита́ть / perfective прочита́ть."
+}
